@@ -1,8 +1,9 @@
 // Runs in Kitesurf's restricted engine: no setTimeout, no optional chaining, no page.evaluate arguments.
 // __URL__, __ZIP__ and __DELIVER__ are filled in by plates/amazon.py before the script runs.
-// Images, media and fonts are skipped: two full Amazon pages otherwise exceed the session memory.
+// Images, media, fonts and external scripts are skipped: all scraped fields are server-rendered,
+// and loading ~100+ scripts across two Amazon pages exceeds Kitesurf's worker memory.
 await page.setRequestInterception(true);
-page.on('request', r => ['image', 'media', 'font'].includes(r.resourceType()) ? r.abort() : r.continue());
+page.on('request', r => ['image', 'media', 'font', 'script'].includes(r.resourceType()) ? r.abort() : r.continue());
 await page.goto(__URL__, { waitUntil: 'domcontentloaded' });
 await page.waitForSelector('#glow-ingress-line2, form[action*="validateCaptcha"]', { timeout: 40000 });
 // Amazon prices for the visitor's location (Amazon.es drops Spanish VAT abroad). Set the market's
