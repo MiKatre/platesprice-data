@@ -322,6 +322,7 @@ def test_main_skips_paused_markets_and_preserves_their_saved_state(tmp_path, mon
     }
     us_page = page(deliver="New York 10001", price="$79.95", availability="In Stock")
     saved_es, _ = collect("ES", lambda source: search if "/s?k=" in source else page())
+    monkeypatch.setitem(amazon.MARKETS["ES"], "paused", True)
     monkeypatch.setattr(amazon, "OUT", tmp_path)
     (tmp_path / "latest.json").write_text(
         amazon.Snapshot(generated_at=saved_es.attempted_at, sources=[saved_es]).model_dump_json()

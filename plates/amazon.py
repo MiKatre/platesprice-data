@@ -41,8 +41,6 @@ MARKETS = {
         # Each product session sets this postcode first; only pages priced for Spain count.
         "zip": "28001",
         "deliver": r"\b28001\b",
-        # Paused 2026-11-25: Amazon.es serves validateCaptcha/503 blocks via Kitesurf since Nov 20.
-        "paused": True,
     },
     "US": {
         "id": "amazon-us",
