@@ -1,18 +1,52 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T02:09:46.538725Z",
+ "generated_at": "2026-12-16T02:35:15.306450Z",
  "sources": [
   {
    "id": "amazon-es",
    "name": "Amazon.es",
    "status": "ok",
-   "attempted_at": "2026-12-15T02:01:50.617396Z",
-   "last_success_at": "2026-12-15T02:01:50.617396Z",
+   "attempted_at": "2026-12-16T02:26:53.678176Z",
+   "last_success_at": "2026-12-16T02:26:53.678176Z",
    "retained_previous": true,
    "error": null,
    "collection_mode": "automated",
    "reviewed_at": null,
    "offers": [
+    {
+     "id": "amazon-es:B0DNSGFJLQ",
+     "sku": null,
+     "condition": "unknown",
+     "source_id": "amazon-es",
+     "market": "ES",
+     "currency": "EUR",
+     "title": "Amazon Basics 2.5cm Grip Hierro fundido Weight Plates",
+     "variant_title": "4 x 5 kg",
+     "variant_id": "B0DNSGFJLQ",
+     "source_url": "https://www.amazon.es/dp/B0DNSGFJLQ",
+     "plate_type": "iron",
+     "sale_unit": "set",
+     "components": [
+      {
+       "weight": "5",
+       "unit": "kg",
+       "count": 4
+      }
+     ],
+     "total_weight_kg": "20",
+     "price": "85.49",
+     "price_per_kg": "4.274500",
+     "price_per_lb": "1.938881",
+     "available": true,
+     "stock_status": "unknown",
+     "tax_basis": "included",
+     "shipping_status": "unknown",
+     "shipping_price": null,
+     "delivered_price": null,
+     "observed_at": "2026-12-16T02:26:53.678176Z",
+     "pack_evidence": "4 x 5 kg",
+     "price_basis": "Amazon buy box (Remitente / Vendedor Amazon); shipping unverified."
+    },
     {
      "id": "amazon-es:B0GQ1T6KPV",
      "sku": null,
@@ -46,40 +80,6 @@
      "observed_at": "2026-12-15T02:01:50.617396Z",
      "pack_evidence": "2.5-5 libras (juego de 4 piezas); 4 item(s)",
      "price_basis": "Amazon buy box (Remitente / Vendedor Amazon US); shipping unverified."
-    },
-    {
-     "id": "amazon-es:B0DNSGFJLQ",
-     "sku": null,
-     "condition": "unknown",
-     "source_id": "amazon-es",
-     "market": "ES",
-     "currency": "EUR",
-     "title": "Amazon Basics 2.5cm Grip Hierro fundido Weight Plates",
-     "variant_title": "4 x 5 kg",
-     "variant_id": "B0DNSGFJLQ",
-     "source_url": "https://www.amazon.es/dp/B0DNSGFJLQ",
-     "plate_type": "iron",
-     "sale_unit": "set",
-     "components": [
-      {
-       "weight": "5",
-       "unit": "kg",
-       "count": 4
-      }
-     ],
-     "total_weight_kg": "20",
-     "price": "85.49",
-     "price_per_kg": "4.274500",
-     "price_per_lb": "1.938881",
-     "available": true,
-     "stock_status": "unknown",
-     "tax_basis": "included",
-     "shipping_status": "unknown",
-     "shipping_price": null,
-     "delivered_price": null,
-     "observed_at": "2026-12-13T21:52:16.164671Z",
-     "pack_evidence": "4 x 5 kg",
-     "price_basis": "Amazon buy box (Remitente / Vendedor Amazon); shipping unverified."
     },
     {
      "id": "amazon-es:B0BW1YZCKD",
@@ -481,8 +481,8 @@
    "documents": [],
    "coverage": {
     "products": 30,
-    "loaded": 2,
-    "captcha": 28,
+    "loaded": 4,
+    "captcha": 26,
     "offers": 1,
     "per_kg": 1
    },
@@ -492,8 +492,8 @@
   {
    "id": "amazon-us",
    "name": "Amazon.com",
-   "status": "ok",
-   "attempted_at": "2026-12-15T02:05:54.140087Z",
+   "status": "failed",
+   "attempted_at": "2026-12-16T02:31:56.906709Z",
    "last_success_at": "2026-12-15T02:05:54.140087Z",
    "retained_previous": true,
    "error": null,
@@ -851,11 +851,11 @@
    ],
    "documents": [],
    "coverage": {
-    "products": 30,
-    "loaded": 4,
-    "captcha": 26,
-    "offers": 1,
-    "per_kg": 1
+    "products": 0,
+    "loaded": 0,
+    "captcha": 0,
+    "offers": 0,
+    "per_kg": 0
    },
    "issues": [],
    "catalog_signature": null
